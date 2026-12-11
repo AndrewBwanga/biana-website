@@ -1,0 +1,6 @@
+{
+  "name": "biana-enterprises",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@netlify/blobs": "latest" }
+}
